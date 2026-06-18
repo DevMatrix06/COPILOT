@@ -1,0 +1,29 @@
+evals:
+  - id: feature_matching
+    name: "Feature Matching Accuracy"
+    script: "evals/run_feature_matching.py"
+    mode: local
+    metric_key: "matching_accuracy"
+    description: "Optimal-assignment vs greedy feature matching accuracy"
+
+  - id: universality_score
+    name: "Universality Score"
+    script: "evals/run_universality_score.py"
+    mode: local
+    metric_key: "universality_score"
+    description: "Cross-model feature universality score (0-1)"
+
+  - id: baseline_comparison
+    name: "Baseline Comparison"
+    script: "evals/run_baseline_comparison.py"
+    mode: local
+    metric_key: "improvement_over_baseline"
+    description: "Improvement of optimal-assignment over greedy baseline"
+
+  - id: scale_universality
+    name: "Scale Universality (GPU)"
+    script: "evals/run_scale_universality.py"
+    mode: kaggle
+    metric_key: "scale_universality_score"
+    description: "Universality vs model scale across Pythia and Gemma Scope"
+    kaggle_notebook_template: "templates/scale_universality_notebook.ipynb"

@@ -1,0 +1,35 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-gray-950 text-gray-100;
+  }
+}
+
+@layer components {
+  .card {
+    @apply bg-gray-900 border border-gray-800 rounded-xl p-4;
+  }
+  .btn {
+    @apply px-3 py-1.5 rounded-lg text-sm font-medium transition-colors;
+  }
+  .btn-primary {
+    @apply btn bg-indigo-600 hover:bg-indigo-500 text-white;
+  }
+  .btn-danger {
+    @apply btn bg-red-700 hover:bg-red-600 text-white;
+  }
+  .btn-ghost {
+    @apply btn bg-gray-800 hover:bg-gray-700 text-gray-300;
+  }
+  .badge {
+    @apply inline-flex items-center px-2 py-0.5 rounded-full text-xs font-medium;
+  }
+  .badge-green  { @apply badge bg-green-900 text-green-300; }
+  .badge-yellow { @apply badge bg-yellow-900 text-yellow-300; }
+  .badge-red    { @apply badge bg-red-900 text-red-300; }
+  .badge-blue   { @apply badge bg-blue-900 text-blue-300; }
+  .badge-gray   { @apply badge bg-gray-800 text-gray-400; }
+}

@@ -1,0 +1,27 @@
+app:
+  name: "Capstone Copilot"
+  host: "127.0.0.1"
+  port: 8000
+  frontend_port: 5173
+
+repo:
+  local_path: "D:/Projects/research_repo"
+  branch: "main"
+  project_brief: "project_brief.md"
+
+groq:
+  model: "llama-3.3-70b-versatile"
+  daily_call_limit: 1000
+  warn_at: 850
+
+scheduler:
+  paper_scout_cron: "0 2 * * *"   # 2am nightly
+  progress_judge_cron: "0 9 * * 1" # 9am every Monday
+
+aider:
+  max_retries: 1
+  timeout_seconds: 300
+  forbidden_files:
+    - "project_brief.md"
+    - ".github/"
+    - "copilot/"
